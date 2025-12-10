@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard: Fresa con Crema</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="menu.js"></script>
+</head>
+<body>
+    <button class="hamburger-menu">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+<div class="mobile-overlay"></div>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+               <h2>🍓 FresaCrema</h2>
+               <button class="close-sidebar">×</button>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active">
+                    <span class="nav-icon">🏠</span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">📈</span>
+                    <span>Ventas</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">👥</span>
+                    <span>Clientes</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">🍓</span>
+                    <span>Productos</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">💰</span>
+                    <span>Ingresos</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">⚙️</span>
+                    <span>Configuración</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Header -->
+        <header class="header">
+            <div class="header-search">
+                <input type="search" placeholder="Buscar pedidos...">
+            </div>
+            <div class="header-actions">
+                <button class="icon-btn">🔔<span class="badge">3</span></button>
+                <button class="icon-btn">📱<span class="badge">5</span></button>
+                <div class="user-profile">
+                    <img src="imagen/Photocon.png" alt="Usuario">
+                    <span>Administrador</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="page-header">
+                <h1>🍓 FRESA CON CREMA TU ANTOJITO</h1>
+                <button class="btn-primary">+ Nuevo Pedido</button>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stat-card stat-pink">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-info">
+                        <h3>1,234</h3>
+                        <p>Clientes Felices</p>
+                        <span class="stat-change positive">+25.5%</span>
+                    </div>
+                </div>
+                <div class="stat-card stat-red">
+                    <div class="stat-icon">💰</div>
+                    <div class="stat-info">
+                        <h3>$23,450</h3>
+                        <p>Ingresos Mensuales</p>
+                        <span class="stat-change positive">+18.2%</span>
+                    </div>
+                </div>
+                <div class="stat-card stat-green">
+                    <div class="stat-icon">🍓</div>
+                    <div class="stat-info">
+                        <h3>856</h3>
+                        <p>Pedidos Este Mes</p>
+                        <span class="stat-change positive">+13.1%</span>
+                    </div>
+                </div>
+                <div class="stat-card stat-cream">
+                    <div class="stat-icon">⭐</div>
+                    <div class="stat-info">
+                        <h3>4.9</h3>
+                        <p>Satisfacción Clientes</p>
+                        <span class="stat-change positive">+0.4</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts and Tables -->
+            <div class="content-grid">
+                <!-- Pedidos Recientes -->
+                <div class="card">
+                    <h3>🍓 Pedidos Recientes</h3>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <div class="activity-icon">🍓</div>
+                            <div class="activity-content">
+                                <p><strong>Fresa con crema familiar + toppings</strong></p>
+                                <span>Pedido #123 - Hace 5 minutos</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">💰</div>
+                            <div class="activity-content">
+                                <p><strong>Pedido entregado: $45.80</strong></p>
+                                <span>Cliente satisfecho - Hace 15 minutos</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">📦</div>
+                            <div class="activity-content">
+                                <p><strong>Pedido a domicilio #1234</strong></p>
+                                <span>En camino - Hace 1 hora</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">⭐</div>
+                            <div class="activity-content">
+                                <p><strong>Reseña 5 estrellas recibida</strong></p>
+                                <span>"¡El mejor antojito!" - Hace 2 horas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Productos Más Vendidos -->
+                <div class="card">
+                    <h3>🍓 Productos Estrella</h3>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Producto</th>
+                                <th>Ventas</th>
+                                <th>Ingresos</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>🍓 Fresa Clásica</td>
+                                <td>345</td>
+                                <td>$10,350</td>
+                            </tr>
+                            <tr>
+                                <td>🍫 Fresa con Chocolate</td>
+                                <td>289</td>
+                                <td>$11,560</td>
+                            </tr>
+                            <tr>
+                                <td>🥭 Fresa con Frutas</td>
+                                <td>256</td>
+                                <td>$10,240</td>
+                            </tr>
+                            <tr>
+                                <td>👨‍👩‍👧‍👦 Combo Familiar</td>
+                                <td>198</td>
+                                <td>$9,900</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Ventas Mensuales -->
+                <div class="card card-full">
+                    <h3>📈 Ventas Mensuales - FRESA CON CREMA</h3>
+                    <div class="chart-container">
+                        <div class="bar-chart">
+                            <div class="bar" style="height: 50%"><span>Ene</span></div>
+                            <div class="bar" style="height: 60%"><span>Feb</span></div>
+                            <div class="bar" style="height: 65%"><span>Mar</span></div>
+                            <div class="bar" style="height: 70%"><span>Abr</span></div>
+                            <div class="bar" style="height: 75%"><span>May</span></div>
+                            <div class="bar" style="height: 85%"><span>Jun</span></div>
+                            <div class="bar" style="height: 90%"><span>Jul</span></div>
+                            <div class="bar" style="height: 95%"><span>Ago</span></div>
+                            <div class="bar" style="height: 100%"><span>Sep</span></div>
+                            <div class="bar" style="height: 110%"><span>Oct</span></div>
+                            <div class="bar" style="height: 120%"><span>Nov</span></div>
+                            <div class="bar" style="height: 130%"><span>Dic</span></div>
+                        </div>
+                    </div>
+                    <p class="chart-note">🍓 Temporada alta de fresas: Octubre a Diciembre</p>
+                </div>
+            </div>
+            
+            <!-- Información Adicional -->
+            <div class="content-grid">
+                <div class="card">
+                    <h3>🍓 Toppings Populares</h3>
+                    <ul class="toppings-list">
+                        <li>✅ Chocolate derretido (85%)</li>
+                        <li>✅ Leche condensada (78%)</li>
+                        <li>✅ Granola (65%)</li>
+                        <li>✅ Nueces (52%)</li>
+                        <li>✅ Miel (48%)</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>📅 Próximos Eventos</h3>
+                    <div class="event-item">
+                        <p><strong>Festival de la Fresa</strong></p>
+                        <span>15-20 Noviembre - Stand #45</span>
+                    </div>
+                    <div class="event-item">
+                        <p><strong>Nuevo Sabor: Fresa con Oreo</strong></p>
+                        <span>Lanzamiento: 1 Diciembre</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
